@@ -1,0 +1,48 @@
+name: glioma-scar
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+
+  # Deep learning (CUDA 12.1)
+  - pytorch=2.2.2
+  - torchvision=0.17.2
+  - pytorch-cuda=12.1
+
+  # Scientific computing
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - pandas=2.3.3
+  - scikit-learn=1.7.2
+
+  # Medical imaging
+  - simpleitk=2.5.6
+  - nibabel=5.4.2
+  - monai=1.4.0
+
+  # Visualization
+  - matplotlib=3.10.9
+  - seaborn=0.13.2
+
+  - pip:
+      # Segmentation
+      - nnunetv2==2.8.1
+      - yucca==2.2.6
+
+      # Radiomics
+      - pyradiomics==3.0.1
+
+      # Survival analysis
+      - lifelines==0.30.0
+      - scikit-survival==0.25.0
+
+      # Utilities
+      - tqdm==4.70.0
+      - pyyaml==6.0.3
+      - einops==0.8.2
+      - wandb==0.29.0
