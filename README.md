@@ -53,3 +53,7 @@ The study uses two publicly available datasets:
 - [UCSD-PTGBM](https://www.cancerimagingarchive.net/collection/ucsd-ptgbm/)
 
 Please refer to the original dataset publications and access requirements before downloading or using the data.
+
+## Acknowledgements
+
+This implementation builds upon the nnU-Net framework and pretrained 3D segmentation models. Please refer to the corresponding original publications and repositories when using these components.
